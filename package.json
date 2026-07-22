@@ -1,0 +1,32 @@
+{
+  "name": "vision-bridge-skill",
+  "version": "0.1.0",
+  "description": "Simple Agent Skill for image understanding through OpenAI-compatible vision APIs",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "check": "node --check scripts/vision.js && node scripts/vision.js --help > /dev/null",
+    "test": "node --test",
+    "ci": "npm run check && npm test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "agent-skill",
+    "vision",
+    "openai-compatible",
+    "claude-code",
+    "codex",
+    "ocr"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/asuojun/vision-bridge-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/asuojun/vision-bridge-skill/issues"
+  },
+  "homepage": "https://github.com/asuojun/vision-bridge-skill#readme"
+}
