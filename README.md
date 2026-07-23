@@ -1,6 +1,5 @@
 # Vision Bridge Skill
 
-[![CI](https://github.com/asuojun/vision-bridge-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/asuojun/vision-bridge-skill/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 English | [简体中文](README_zh.md)
